@@ -1,0 +1,20 @@
+{
+  "function_id": "0x4b20791490fc641f716395b6d9d5c95570a7d5876aaf07d9d060d5fe50d91bd7::heirloom::create_emergency_plan",
+  "type_args": [],
+  "args": [
+    "plan_test_123",
+    "Test Plan",
+    "Test description",
+    ["0x4b20791490fc641f716395b6d9d5c95570a7d5876aaf07d9d060d5fe50d91bd7"],
+    ["Test Beneficiary"],
+    ["Child"],
+    [100],
+    ["asset_1"],
+    ["token"],
+    ["Test Asset"],
+    ["Test asset description"],
+    ["inactivity"],
+    [30],
+    ["30 days inactivity"]
+  ]
+}

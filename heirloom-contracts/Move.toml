@@ -1,0 +1,15 @@
+[package]
+name = "Heirloom"
+version = "1.0.0"
+upgrade_policy = "compatible"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "main" }
+
+[addresses]
+heirloom = "0xd839b90e74e58b2f362c047e40cff83771ec39c9e54023c33327dc4bda5bebc5"
+std = "0x1"
+aptos_framework = "0x1"
+
+[dev-dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "main" } 
